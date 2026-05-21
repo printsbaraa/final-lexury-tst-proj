@@ -28,34 +28,165 @@ const seedData = async () => {
 
     // Array of luxury perfumes
     const perfumes = [
-      {
-        name: 'Oud Imperial',
-        description: 'A deep, hypnotic blend of premium Cambodi Oud, damask rose, and rich tobacco notes. Perfect for evening sophistication.',
-        price: 295.00,
-        imageUrl: '',
-        createdBy: savedUser._id
-      },
-      {
-        name: 'Santal Nectar',
-        description: 'Creamy Australian sandalwood balanced with warm amber, sweet vanilla, and a touch of spiced cardamom.',
-        price: 240.00,
-        imageUrl: '',
-        createdBy: savedUser._id
-      },
-      {
-        name: 'Bergamote Sauvage',
-        description: 'A vibrant blast of hand-picked Calabrian bergamot, fresh sea salt, and clean white musk.',
-        price: 185.00,
-        imageUrl: '',
-        createdBy: savedUser._id
-      },
-      {
-        name: 'Rose de Grasse',
-        description: 'An opulent floral tribute capturing the freshness of rose petals at dawn, enriched with pink pepper and patchouli.',
-        price: 260.00,
-        imageUrl: '',
-        createdBy: savedUser._id
-      }
+        {
+
+            name: "Royal Oud Perfume",
+
+            brand: "Luxury Collection",
+
+            price: 65,
+
+            category: "Men",
+
+            description: "A strong luxury oud fragrance with long-lasting scent.",
+
+            image: "https://images.unsplash.com/photo-1594035910387-fea47794261f"
+
+        },
+
+        {
+
+            name: "Vanilla Bloom Perfume",
+
+            brand: "Luxury Collection",
+
+            price: 55,
+
+            category: "Women",
+
+            description: "A soft vanilla perfume mixed with floral notes.",
+
+            image: "https://images.unsplash.com/photo-1541643600914-78b084683601"
+
+        },
+
+        {
+
+            name: "Ocean Fresh Perfume",
+
+            brand: "Luxury Collection",
+
+            price: 48,
+
+            category: "Unisex",
+
+            description: "A fresh clean scent inspired by sea breeze.",
+
+            image: "https://images.unsplash.com/photo-1563170351-be82bc888aa4"
+
+        },
+        {
+
+            name: "Black Diamond",
+
+            brand: "Luxury Collection",
+
+            price: 85,
+
+            category: "Men",
+
+            description: "Premium woody fragrance with oud and amber notes.",
+
+            image: "https://via.placeholder.com/300"
+
+        },
+
+        {
+
+            name: "Golden Rose",
+
+            brand: "Luxury Collection",
+
+            price: 72,
+
+            category: "Women",
+
+            description: "Elegant floral scent with rose and vanilla essence.",
+
+            image: "https://via.placeholder.com/300"
+
+        },
+
+        {
+
+            name: "Midnight Musk",
+
+            brand: "Luxury Collection",
+
+            price: 68,
+
+            category: "Unisex",
+
+            description: "Deep musk fragrance suitable for evening occasions.",
+
+            image: "https://via.placeholder.com/300"
+
+        },
+
+        {
+
+            name: "Ocean Breeze",
+
+            brand: "Luxury Collection",
+
+            price: 55,
+
+            category: "Men",
+
+            description: "Fresh aquatic scent inspired by the sea.",
+
+            image: "https://via.placeholder.com/300"
+
+        },
+
+        {
+
+            name: "Velvet Orchid",
+
+            brand: "Luxury Collection",
+
+            price: 79,
+
+            category: "Women",
+
+            description: "Rich floral perfume blended with exotic orchid notes.",
+
+            image: "https://via.placeholder.com/300"
+
+        },
+
+        {
+
+            name: "Silver Night",
+
+            brand: "Luxury Collection",
+
+            price: 88,
+
+            category: "Men",
+
+            description: "Luxury oriental fragrance with spices and oud.",
+
+            image: "https://via.placeholder.com/300"
+
+        },
+
+        {
+
+            name: "Pure Jasmine",
+
+            brand: "Luxury Collection",
+
+            price: 60,
+
+            category: "Women",
+
+            description: "Refreshing jasmine scent with soft floral touch.",
+
+            image
+        }
+
+
     ];
 
     await Item.insertMany(perfumes);
